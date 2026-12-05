@@ -1,0 +1,8 @@
+PyWarden GitHub starter presentation
+
+README.md: GitHub project presentation (Spanish/English technical terminology).
+assets/pywarden-brand.png: supplied PyWarden logo screenshot.
+web-demo/: original web presentation and demo assets from the supplied ZIP.
+
+Note: the supplied ZIP did not include Python source code, tests, requirements.txt, or LICENSE.
+The README distinguishes planned/intended lab scope from verified files.
