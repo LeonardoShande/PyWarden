@@ -1,2 +1,0 @@
-# PyWarden
-cybersecurity with python
