@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 <img src="assets/pywarden-brand.png" alt="PyWarden — logo" width="720">
@@ -191,3 +192,7 @@ No `LICENSE` file was included in the supplied project archive. If you want this
 **PyWarden — Learn security. Test assumptions. Build better defenses.**
 
 </div>
+=======
+# PyWarden
+cybersecurity with python
+>>>>>>> origin/main
