@@ -181,10 +181,6 @@ Contributions, corrections, and educational improvements are welcome.
 4. Add tests or documentation where appropriate.
 5. Open a Pull Request explaining the change and how it was tested.
 
-## License
-
-No `LICENSE` file was included in the supplied project archive. If you want this project to be open source with minimal restrictions, you can add the **MIT License** as the repository's `LICENSE` file. Until that file is added, the project should be treated as having no explicit open-source license.
-
 ---
 
 <div align="center">
